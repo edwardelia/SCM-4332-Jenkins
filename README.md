@@ -19,3 +19,7 @@ This companion requires the existing job to be available on the same Jenkins con
 ## Submission
 
 Submit the GitHub profile URL specified by the assignment. Keep the main assignment repository and this companion accessible only as permitted by the course requirements.
+
+## Recorded build evidence
+
+[jenkins-success.log](Evidence/jenkins-success.log) is the earlier successful Jenkins run copied from the main repository. Its deployment stages were skipped. It is not a run of this companion pipeline.
